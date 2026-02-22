@@ -1,0 +1,5 @@
+package Model.Enum;
+
+public enum Genre {
+    SCIENCE , FICTION ,HISTORY,TECHNOLOGY,ART,PHILOSOPHY,BIOGRAPHY ,CHILDREN
+}
